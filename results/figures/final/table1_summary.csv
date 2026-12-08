@@ -1,0 +1,7 @@
+﻿Feature,Median by generation (1st → 2nd → 3rd → 4th),"Generation effect ε², all songs","Generation effect ε², 2015–2023 only",Trend per year (Sen's slope),Pattern
+English ratio,0.00 → 0.07 → 0.18 → 0.47,0.063*,0.098*,+0.00556*,Higher in later generations; rises over time
+Lexical diversity (MTLD),14.4 → 9.5 → 10.6 → 12.9,0.041*,0.010 (n.s.),No trend,U-shaped over time (lowest 2010–14); generation gap reflects release period
+Lexical diversity (TTR),0.29 → 0.26 → 0.27 → 0.31,0.013*,0.013 (n.s.),No trend,U-shaped over time (lowest 2010–14); generation gap reflects release period
+Mean phrase length,3.6 → 3.6 → 3.4 → 3.6,0.001 (n.s.),0.003 (n.s.),No trend,No generation difference or trend
+Switches within lines,0.0 → 0.0 → 1.0 → 3.7,0.050*,0.069*,+0.0723*,Higher in later generations; rises over time
+Switches at line breaks,0.0 → 2.2 → 4.7 → 7.5,0.059*,0.057*,+0.135*,Higher in later generations; rises over time
